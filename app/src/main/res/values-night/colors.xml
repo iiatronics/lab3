@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="board_water">#12324A</color>
+    <color name="board_grid">#2F5D80</color>
+    <color name="board_label">#C5D5E4</color>
+    <color name="board_ship">#9FB4C7</color>
+    <color name="board_miss">#7FA8C9</color>
+    <color name="board_highlight">#FFFFFF</color>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Battleship</string>
+
+    <string name="board_columns">ABCDEFGHIJ</string>
+
+    <string name="status_setup">Your fleet is in position. Shuffle it or start the battle.</string>
+    <string name="status_player_turn">Your turn. Tap a cell of the enemy waters.</string>
+    <string name="status_computer_turn">The enemy is taking aim…</string>
+    <string name="status_computer_won">Defeat. The enemy has sunk your fleet.</string>
+    <plurals name="status_player_won">
+        <item quantity="one">Victory! The enemy fleet is sunk with %d shot.</item>
+        <item quantity="other">Victory! The enemy fleet is sunk with %d shots.</item>
+    </plurals>
+
+    <string name="event_player_shot">You: %1$s — %2$s</string>
+    <string name="event_computer_shot">Enemy: %1$s — %2$s</string>
+    <string name="result_miss">miss</string>
+    <string name="result_hit">hit!</string>
+    <string name="result_sunk">ship sunk!</string>
+
+    <string name="enemy_board">Enemy waters</string>
+    <string name="player_board">Your fleet</string>
+    <plurals name="ships_afloat">
+        <item quantity="one">%d ship afloat</item>
+        <item quantity="other">%d ships afloat</item>
+    </plurals>
+    <string name="board_caption" translatable="false">%1$s · %2$s</string>
+
+    <string name="button_shuffle">Shuffle</string>
+    <string name="button_start">Start battle</string>
+    <string name="menu_new_game">New game</string>
+    <string name="menu_difficulty">Difficulty</string>
+    <string name="menu_language">Language</string>
+    <string name="confirm_new_game">The current battle will be lost. Start a new game?</string>
+
+    <string name="difficulty_easy">Easy</string>
+    <string name="difficulty_normal">Normal</string>
+
+    <string name="language_system">System default</string>
+</resources>

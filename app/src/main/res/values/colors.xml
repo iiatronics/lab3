@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#1E4E79</color>
+    <color name="navy_dark">#153A5B</color>
+    <color name="accent">#F4A340</color>
+    <color name="ic_launcher_background">#1E4E79</color>
+
+    <color name="board_water">#D6ECFA</color>
+    <color name="board_grid">#7FA8C9</color>
+    <color name="board_label">#33475B</color>
+    <color name="board_ship">#4A6278</color>
+    <color name="board_miss">#55789A</color>
+    <color name="board_hit">#F4A340</color>
+    <color name="board_hit_cross">#3D1F00</color>
+    <color name="board_sunk">#A83232</color>
+    <color name="board_sunk_cross">#FFFFFF</color>
+    <color name="board_highlight">#212121</color>
+</resources>

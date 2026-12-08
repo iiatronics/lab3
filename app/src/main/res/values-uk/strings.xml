@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Морський бій</string>
+
+    <string name="board_columns">АБВГДЕЖЗИК</string>
+
+    <string name="status_setup">Ваш флот на позиціях. Перемішайте його або починайте бій.</string>
+    <string name="status_player_turn">Ваш хід. Торкніться клітинки у водах противника.</string>
+    <string name="status_computer_turn">Противник прицілюється…</string>
+    <string name="status_computer_won">Поразка. Противник потопив ваш флот.</string>
+    <plurals name="status_player_won">
+        <item quantity="one">Перемога! Флот противника потоплено за %d постріл.</item>
+        <item quantity="few">Перемога! Флот противника потоплено за %d постріли.</item>
+        <item quantity="many">Перемога! Флот противника потоплено за %d пострілів.</item>
+        <item quantity="other">Перемога! Флот противника потоплено за %d пострілу.</item>
+    </plurals>
+
+    <string name="event_player_shot">Ви: %1$s — %2$s</string>
+    <string name="event_computer_shot">Противник: %1$s — %2$s</string>
+    <string name="result_miss">мимо</string>
+    <string name="result_hit">влучання!</string>
+    <string name="result_sunk">корабель потоплено!</string>
+
+    <string name="enemy_board">Води противника</string>
+    <string name="player_board">Ваш флот</string>
+    <plurals name="ships_afloat">
+        <item quantity="one">%d корабель на плаву</item>
+        <item quantity="few">%d кораблі на плаву</item>
+        <item quantity="many">%d кораблів на плаву</item>
+        <item quantity="other">%d корабля на плаву</item>
+    </plurals>
+
+    <string name="button_shuffle">Перемішати</string>
+    <string name="button_start">Почати бій</string>
+    <string name="menu_new_game">Нова гра</string>
+    <string name="menu_difficulty">Складність</string>
+    <string name="menu_language">Мова</string>
+    <string name="confirm_new_game">Поточний бій буде втрачено. Почати нову гру?</string>
+
+    <string name="difficulty_easy">Легка</string>
+    <string name="difficulty_normal">Звичайна</string>
+
+    <string name="language_system">Як у системі</string>
+</resources>

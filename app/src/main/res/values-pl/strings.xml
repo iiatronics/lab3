@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Statki</string>
+
+    <string name="board_columns">ABCDEFGHIJ</string>
+
+    <string name="status_setup">Twoja flota jest na pozycjach. Przetasuj ją lub rozpocznij bitwę.</string>
+    <string name="status_player_turn">Twój ruch. Dotknij pola na wodach przeciwnika.</string>
+    <string name="status_computer_turn">Przeciwnik celuje…</string>
+    <string name="status_computer_won">Porażka. Przeciwnik zatopił twoją flotę.</string>
+    <plurals name="status_player_won">
+        <item quantity="one">Zwycięstwo! Flota przeciwnika zatopiona %d strzałem.</item>
+        <item quantity="few">Zwycięstwo! Flota przeciwnika zatopiona %d strzałami.</item>
+        <item quantity="many">Zwycięstwo! Flota przeciwnika zatopiona %d strzałami.</item>
+        <item quantity="other">Zwycięstwo! Flota przeciwnika zatopiona %d strzału.</item>
+    </plurals>
+
+    <string name="event_player_shot">Ty: %1$s — %2$s</string>
+    <string name="event_computer_shot">Przeciwnik: %1$s — %2$s</string>
+    <string name="result_miss">pudło</string>
+    <string name="result_hit">trafiony!</string>
+    <string name="result_sunk">trafiony, zatopiony!</string>
+
+    <string name="enemy_board">Wody przeciwnika</string>
+    <string name="player_board">Twoja flota</string>
+    <plurals name="ships_afloat">
+        <item quantity="one">%d okręt na wodzie</item>
+        <item quantity="few">%d okręty na wodzie</item>
+        <item quantity="many">%d okrętów na wodzie</item>
+        <item quantity="other">%d okrętu na wodzie</item>
+    </plurals>
+
+    <string name="button_shuffle">Przetasuj</string>
+    <string name="button_start">Rozpocznij bitwę</string>
+    <string name="menu_new_game">Nowa gra</string>
+    <string name="menu_difficulty">Poziom trudności</string>
+    <string name="menu_language">Język</string>
+    <string name="confirm_new_game">Bieżąca bitwa zostanie utracona. Rozpocząć nową grę?</string>
+
+    <string name="difficulty_easy">Łatwy</string>
+    <string name="difficulty_normal">Normalny</string>
+
+    <string name="language_system">Domyślny systemowy</string>
+</resources>

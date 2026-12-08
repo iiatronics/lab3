@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menuNewGame"
+        android:showAsAction="never"
+        android:title="@string/menu_new_game" />
+    <item
+        android:id="@+id/menuDifficulty"
+        android:showAsAction="never"
+        android:title="@string/menu_difficulty" />
+    <item
+        android:id="@+id/menuLanguage"
+        android:showAsAction="never"
+        android:title="@string/menu_language" />
+</menu>
